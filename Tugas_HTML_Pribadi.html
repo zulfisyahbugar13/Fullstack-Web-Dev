@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Saya - Portofolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f9fafb;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Navbar / Header Menu -->
+    <nav class="bg-white border-b border-gray-200 sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="text-xl font-bold tracking-tight">ArchNine</div>
+            <div class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#home" class="hover:text-blue-600 transition">Header</a>
+                <a href="#about" class="hover:text-blue-600 transition">Biodata</a>
+                <a href="#portfolio" class="hover:text-blue-600 transition">Portofolio</a>
+            </div>
+            <!-- Mobile Menu Icon (Placeholder) -->
+            <div class="md:hidden">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section / Header -->
+    <section id="home" class="max-w-6xl mx-auto px-4 py-12 md:py-20 border-b border-gray-200">
+        <div class="flex flex-col md:flex-row items-center gap-12">
+            <!-- Left Content -->
+            <div class="flex-1 space-y-4">
+                <h1 class="text-3xl md:text-4xl font-bold leading-tight">Selamat Datang di Website Zull</h1>
+                <p class="text-gray-600 text-lg">Ini adalah contoh header dengan dua kolom. Kolom kiri berisi teks seperti ini yang menjelaskan tentang diri Anda secara singkat.</p>
+                <button class="bg-gray-100 hover:bg-gray-200 text-gray-800 px-6 py-2 border border-gray-300 rounded shadow-sm transition">
+                    Pelajari Lebih Lanjut
+                </button>
+            </div>
+            <!-- Right Content (Image Placeholder) -->
+            <div class="flex-1 w-full">
+                <div class="bg-gray-200 rounded-lg flex items-center justify-center h-[300px] md:h-[400px] text-gray-400 text-4xl font-light border-2 border-dashed border-gray-300">
+                    600 × 400
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section / Biodata -->
+    <section id="about" class="max-w-6xl mx-auto px-4 py-16 border-b border-gray-200">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold mb-2">About Me</h2>
+            <p class="text-gray-500">An Engineer with 7 years experience as project engineer at mechanical and automation for manufacturing. and also Focused Project Management adept at planning, directing and maintaining continuous operations in departments. Experienced in directing manufacturing employees and keeping efficient production in accordance with quality standards. Applying creative and analytical approach to operations for continuous process improvement. Skilled at identifying or anticipating problems and providing solutions</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <!-- Biodata Cards -->
+            <div class="bg-gray-100 p-4 border border-gray-200 text-center rounded hover:shadow-md transition">Full Name</div>
+            <div class="bg-gray-100 p-4 border border-gray-200 text-center rounded hover:shadow-md transition">Education</div>
+            <div class="bg-gray-100 p-4 border border-gray-200 text-center rounded hover:shadow-md transition">Pekerjaan</div>
+            <div class="bg-gray-100 p-4 border border-gray-200 text-center rounded hover:shadow-md transition">Contact</div>
+            <div class="bg-gray-100 p-4 border border-gray-200 text-center rounded hover:shadow-md transition">Hobi</div>
+            <div class="bg-gray-100 p-4 border border-gray-200 text-center rounded hover:shadow-md transition">Alamat</div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="max-w-6xl mx-auto px-4 py-16">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold">Portofolio</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Project 1 -->
+            <div class="bg-white border border-gray-200 rounded-lg overflow-hidden group shadow-sm hover:shadow-lg transition">
+                <div class="bg-gray-200 h-48 flex items-center justify-center text-gray-400 text-2xl border-b border-gray-100">
+                    350 × 200
+                </div>
+                <div class="p-6 text-center">
+                    <h3 class="font-bold text-lg">Proyek 1</h3>
+                    <p class="text-gray-500 text-sm mt-1">Deskripsi proyek 1.</p>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="bg-white border border-gray-200 rounded-lg overflow-hidden group shadow-sm hover:shadow-lg transition">
+                <div class="bg-gray-200 h-48 flex items-center justify-center text-gray-400 text-2xl border-b border-gray-100">
+                    350 × 200
+                </div>
+                <div class="p-6 text-center">
+                    <h3 class="font-bold text-lg">Proyek 2</h3>
+                    <p class="text-gray-500 text-sm mt-1">Deskripsi proyek 2.</p>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="bg-white border border-gray-200 rounded-lg overflow-hidden group shadow-sm hover:shadow-lg transition">
+                <div class="bg-gray-200 h-48 flex items-center justify-center text-gray-400 text-2xl border-b border-gray-100">
+                    350 × 200
+                </div>
+                <div class="p-6 text-center">
+                    <h3 class="font-bold text-lg">Proyek 3</h3>
+                    <p class="text-gray-500 text-sm mt-1">Deskripsi proyek 3.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-200 py-8 text-center text-gray-400 text-sm">
+        &copy; 2024 Nama Anda. Dibuat sesuai referensi gambar.
+    </footer>
+
+</body>
+</html>
